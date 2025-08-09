@@ -1,0 +1,614 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+a{
+    color:inherit;
+    text-decoration: none;
+}
+.plko{
+    padding-top:5% ;
+    padding-left: 2%;
+}
+.pm{
+    border: 1px solid rgb(255, 166, 0);
+    color:rgb(255, 166, 0);
+    text-align: center;
+    width: fit-content;
+    padding: 15px 10px;
+    margin-left: 50%;
+    letter-spacing: 3px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+margin-right: 5%;
+}
+.drfe{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding-top: 3%;
+ 
+}
+.drfe div{
+    width: 100%;
+}
+.plo{
+ margin-top: 2%;   
+}
+.pli{
+    display: flex;
+    margin-left: 30%;
+    justify-content: space-between;
+    margin-right: 38%;
+    color: white;
+}
+.opil{
+    background-image: url(img/bgh.jpg);
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+}
+.poiu{
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: white;
+    font-size:62px ;
+    width: 40%;
+    font-weight: 100;
+    margin-left: 10%;
+    padding-top: 19%;
+}
+.plij{
+
+   display: block;
+    background-color: rgb(192, 190, 46);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding: 20px 30px;
+    width: fit-content;
+    font-size: 16px;
+margin-left: 10%;
+}
+.plij:hover{
+            border: 1px solid rgb(255, 166, 0);
+    color:rgb(255, 166, 0);
+    background-color: unset;
+}
+.op{
+    color: white;
+    margin-left: 3%;
+}
+.wer{
+    margin-left: 20%;
+
+}
+.er{
+    padding-top: 10%;
+    font-size:32px ;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+    width: 46%;
+    margin-left: 35%;
+}
+
+.dd{
+    margin-top: 5%;
+font-family: "Jost", sans-serif;
+   margin-left: 10%;
+    display: flex;
+    margin-right: 10%;
+
+}
+.opk{
+    margin-top: 3%;
+    color: rgb(209, 209, 209);
+    line-height: 25px;
+    font-weight: 200;
+width: 70%;
+}
+.e{
+    color:rgb(255, 166, 0);
+    font-size: 24px; 
+}
+.od{
+    background-color: black;
+}
+.eiai{
+    margin-top: 3%;
+    width: 100%;
+ 
+}
+.groundnut{
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+display: flex;
+margin-left: 08%;
+margin-right: 15%;
+margin-top: 5%;
+
+}
+.pkn{
+    width: 100%;
+
+   
+}
+
+.milk{
+    width: 100%;
+    height: 42vh;
+    transform: scale(0.95);
+    transition: all .5s;
+}
+.milk:hover{
+    transform: scale(1);
+}
+
+.garri{
+    color: white;
+    font-size: 23px;
+    margin-top: 2%;
+}
+.sugar{
+color: rgb(255, 166, 0);
+font-size: 21px;
+margin-top: 2%;
+}
+
+.rg{
+ 
+    background-color:  rgb(255, 166, 0);
+   padding: 10px;
+   width:94%;
+   position: absolute;
+    text-align: center;
+   margin-top:73%;
+
+   display: none;
+
+}
+
+.mg{
+
+    background-size: cover;
+    width: 100%;
+    height: 40vh;
+    background-repeat: no-repeat;
+    transform: scale(0.95);
+    transition: all .5s;
+}
+.mg:hover{
+        transform: scale(1);
+}
+
+.mg:hover .rg{
+    display: block;
+
+}
+.tyh{
+    color: white;
+    margin-left:38% ;
+    margin-top: 5%;
+    font-size: 46px;
+    letter-spacing: 3px;
+    font-weight: 100;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.pp{
+    margin-top: 8%;
+    margin-left: 1%;
+}
+.drjn{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 23px;
+
+    margin-top: 2%;
+    line-height: 40px;
+
+  
+}
+.uju{
+    margin-left: 12%;
+    
+}
+.paqh{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.xs{
+    display: flex;
+}
+.xa{
+    border-bottom:1px solid rgba(165, 164, 164, 0.534);
+    border-top: 1px solid rgba(136, 136, 136, 0.575);
+    border-right: 1px solid rgba(131, 130, 130, 0.699);
+    width: fit-content;
+}
+.mariaeeh{
+    color: white;
+    margin-top: 8%;
+    
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+font-weight: 200;
+display: flex;
+justify-content: space-between;
+
+align-items: baseline;
+
+}
+
+.mariaooh{
+margin-left: 5%;
+font-size: 38px;
+}
+
+
+
+
+.mariaahh{
+    background-color: rgb(252, 248, 59);
+    text-align: center;
+    width:fit-content ;
+    padding:15px 20px;
+    margin-right: 5%;
+    color:black;
+    font-size: 18px;
+    font-weight: 400;
+}
+.mariaahh:hover{
+    background-color: unset;
+    color: rgb(252, 248, 59) ;
+    border: 1px solid rgb(252, 255, 96) ;
+}
+.mariaahhahh{
+    width: 100%;
+}
+.el{
+    color: rgb(245, 195, 31);
+    margin-top: 5%;
+    font-size: 23px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+width: 100%;
+font-weight: 200;
+}
+.lore{
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    letter-spacing: 1px;
+    font-size: 16px;
+  width:100%;
+    margin-top: 1.5%;
+}
+.raincoat{
+    color: rgb(245, 195, 31);
+    margin-top: 1.5%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    border-bottom: 2px solid rgb(255, 196, 1);
+padding-bottom: 15px;
+width: fit-content;
+}
+.chass{
+    display: flex;
+    margin-right: 25px;
+    border: 1px solid rgba(104, 104, 104, 0.308);
+}
+
+.rdx{
+    width: 100%;
+}
+.wdv{
+    width: 100%;
+    margin-left: 25px;
+
+}
+.kl{
+    display: flex;
+    margin-top: 4%;
+}
+.coass{
+    color: white;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ;
+    margin-top: 5%;
+    text-align: center;
+    font-size: 42px;
+}
+.ichon{
+margin-top: 3%;
+}
+.cake{
+    color: rgb(255, 208, 0);
+    margin-left: 46%;
+    border: 1px solid  rgb(255, 208, 0);
+    text-align: center;
+    width: 10%;
+    padding: 10px;
+    margin-top: 3%;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+.miromabby{
+    display: flex;
+    margin-left: 6%;
+margin-right: 4%;  
+margin-top: 5%;  
+}
+
+.miromabby div{
+    margin-left: 1%;
+    width: 100%;
+}
+.zoestry{
+    margin-top: 12%;
+
+}
+.babysaja{
+   
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.babysaja:hover{
+    color: rgb(255, 174, 0);
+    border-bottom: 2px solid  rgb(255, 174, 0) ;
+
+}
+
+
+.plg{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 50%;
+    width: 100%;
+
+}
+.fh{
+    display: flex;
+    margin-left: 4%;
+    margin-right: 4%;
+    border-bottom: 1px solid rgb(133, 131, 131);
+    align-items: center;
+   
+
+}
+.giai{
+    width: 63%;
+    margin-left: 5%;
+    margin-top: 4%;
+    font-weight: 600;
+    color: white;
+}
+.vge{
+    color: white;
+    border: 1px solid white;
+    text-align: center;
+padding: 2%;
+    
+    margin-left: 1%;
+
+}
+.lop{
+    display: flex;
+margin-top: 2%;
+margin-left: 5%;
+}
+.wdva{
+    color: white;
+    margin-top: 5%;
+    font-size: 39px;
+    margin-left: 5%;
+}
+.fev{
+    color: white;
+    margin-left: 5%;
+    margin-top: 5xp;
+    font-size: 28px;
+font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ;
+font-weight: 200;
+color: rgb(255, 174, 0);
+}
+.diva{
+    color: white;
+    margin-left: 5%;
+    font-weight: 600;
+    width:59%;
+    margin-top: 10px;
+    
+}
+.ghtu{
+    display: flex;
+ 
+}
+.cjh{
+    display: flex;
+    margin-top: 30px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid rgb(173, 173, 173);
+  
+}
+.dydd{
+    width:53% ;
+}
+.colr{
+    color: white;
+    text-align: center;
+    margin-top: 2%;
+}
+.lko{
+    color:  rgb(255, 174, 0);
+}
+@media ( 320px <= width <= 480px ) {
+    .pli{
+        display: none;
+    }
+.pm{
+    display: none;
+}
+.plko{
+    display: none;
+}
+.opil{
+    width: 200%;
+}
+.wer{
+    width: 90%;
+    margin-left: 5%;
+}
+.opil{
+    width: 100%;
+    height: 200%;
+}
+.od{
+width: 100%;
+}
+.dd{
+display: block;
+}
+.er{
+    width: 90%;
+  margin-left:44px;
+  font-size: 19px;
+}
+.opk{
+    width: 100%;
+}
+.groundnut{
+    flex-direction: column;
+    display: block;
+    margin-left:1%;
+}
+.xs{
+    display: block;
+}
+.kl{
+    display: block;
+}
+.chass{
+    display: block;
+}
+.cake{
+    width: 40%;
+    margin-left: 26%;
+
+}
+.tyh{
+    width: 100%;
+    margin-right: 200%;
+    font-size: 24px;
+}
+.poiu{
+    width: 60%;
+    font-size: 33px;
+}
+.plij{
+    padding: 4%;
+}
+.miromabby{
+    display: block;
+}
+.ghtu{
+    display: block;
+}
+.cjh{
+    display: block;
+}
+.giai{
+    width:150%;
+    margin-left: 10%;
+    line-height: 19px;
+    letter-spacing: 2px;
+}
+.vge{
+    
+    width: 100%;
+    padding: 5%;
+}
+.lop{
+    
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+}
+@media (481px <= width <= 1024px ) {
+
+.po{
+    display:none; 
+}
+.op{
+    display: none;
+}
+.pli{
+    display: none;
+}
+.wer{
+    width: 43%;
+}
+.opil{
+    width: 100%;
+    height: 200%;
+}
+.poiu{
+    font-size: 100px;
+    width: 100%;
+}
+.plij{
+    font-size: 45px;
+}
+.er{
+    font-size: 35px;
+    width: 80%;
+    margin-left: 15%;
+}
+.dd{
+    display: block;
+}
+.opk{
+    font-size: 25px;
+    line-height: 35px;
+}
+.mg{
+    width: 100%;
+    
+    margin-right: 10%;
+ 
+}
+.groundnut{
+display: block;
+width: 78%;
+}
+.kl{
+   margin-left: 5%;
+    flex-direction: column;
+}
+.miromabby{
+    grid-template-columns: auto auto ;
+    display: grid;
+
+    
+    margin-left: 10%;
+    
+
+}
+.plg{
+    display: none;
+}
+.cjh{
+    display: block;
+    
+}
+.giai{
+    width: 100%;
+    margin-left: 20%;
+
+}
+.lop{
+    margin-left: 20%;
+}
+.ghtu{
+    margin-left: 13%;
+}
+.eiai{
+    width: 90%;
+}
+}
